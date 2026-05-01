@@ -12,9 +12,9 @@
   --header-pad-x: clamp(1.25rem, 4vw, 3rem);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --font: "Outfit", system-ui, sans-serif;
-  --board-accent: #4b2a85;
-  --board-pin-row: #fffbe8;
-  --board-pin-badge-bg: #ffe566;
+  --board-accent: #9a7340;
+  --board-pin-row: #f5efe6;
+  --board-pin-badge-bg: #e6d4b8;
 }
 
 *,
@@ -1469,11 +1469,11 @@ body.page-sub {
 }
 
 .notice-page .board-table tbody tr:not(.is-pinned):hover td {
-  background: rgba(75, 42, 133, 0.05);
+  background: rgba(196, 165, 116, 0.12);
 }
 
 .notice-page .board-table tbody tr.is-pinned:hover td {
-  background: #fff3cd;
+  background: rgba(196, 165, 116, 0.2);
 }
 
 .board-pin-badge {
@@ -1484,7 +1484,7 @@ body.page-sub {
   font-size: 0.6875rem;
   font-weight: 800;
   letter-spacing: 0.02em;
-  color: #1a1028;
+  color: rgba(20, 18, 16, 0.88);
   background: var(--board-pin-badge-bg);
   border-radius: 6px;
 }
@@ -1521,7 +1521,7 @@ body.page-sub {
 
 .board-card-item__link:hover,
 .board-card-item__link:focus-visible {
-  background: rgba(75, 42, 133, 0.04);
+  background: rgba(196, 165, 116, 0.1);
   outline: none;
 }
 
@@ -1595,8 +1595,8 @@ body.page-sub {
 }
 
 .board-page-num.is-current {
-  background: var(--board-accent);
-  border-color: var(--board-accent);
+  background: var(--color-ink);
+  border-color: var(--color-ink);
   color: #fff;
   cursor: default;
 }
