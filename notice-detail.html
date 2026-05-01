@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>공지 상세 — cafelog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-sub">
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="cafelog 홈">
+        <svg class="brand-logo" viewBox="0 0 188 36" role="img" aria-hidden="true">
+          <text x="0" y="28" class="brand-logo-text">
+            <tspan class="brand-part brand-part--soft">cafe</tspan><tspan class="brand-part brand-part--strong">log</tspan>
+          </text>
+        </svg>
+      </a>
+
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul class="gnb-list">
+          <li class="gnb-item has-mega">
+            <a href="index.html#intro" class="gnb-link" data-mega="mega-intro">소개</a>
+            <div class="mega" id="mega-intro" role="region" aria-label="소개 하위 메뉴">
+              <div class="mega-inner">
+                <div class="mega-grid">
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">cafelog란</h3>
+                      <p class="mega-desc">취향 데이터를 바탕으로 오늘의 카페를 제안하는 감성 큐레이션 서비스입니다.</p>
+                      <div class="mega-links">
+                        <a href="#">브랜드 스토리</a>
+                        <a href="#">팀 소개</a>
+                        <a href="#">미디어</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1447933601408-2464688a03be?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">비전</h3>
+                      <p class="mega-desc">공간·음료·무드까지 한 번에 느껴지는 ‘감각적인 카페 경험’을 확장합니다.</p>
+                      <div class="mega-links">
+                        <a href="#">ESG</a>
+                        <a href="#">파트너십</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">뉴스룸</h3>
+                      <p class="mega-desc">업데이트와 인터뷰, 이벤트 소식을 모았습니다.</p>
+                      <div class="mega-links">
+                        <a href="notice.html">공지</a>
+                        <a href="#">보도자료</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="gnb-item has-mega">
+            <a href="index.html#ai" class="gnb-link" data-mega="mega-ai">AI 추천</a>
+            <div class="mega" id="mega-ai" role="region" aria-label="AI 추천 하위 메뉴">
+              <div class="mega-inner">
+                <div class="mega-grid">
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1511920172733-8b2cb672d048?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">취향 프로필</h3>
+                      <p class="mega-desc">산미·바디·무드 선호를 학습해 맞춤 리스트를 만듭니다.</p>
+                      <div class="mega-links">
+                        <a href="#">설문 가이드</a>
+                        <a href="#">데이터 안내</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">추천 엔진</h3>
+                      <p class="mega-desc">협업 필터링과 콘텐츠 신호를 결합한 하이브리드 모델입니다.</p>
+                      <div class="mega-links">
+                        <a href="#">기술 블로그</a>
+                        <a href="#">연구 노트</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">리뷰 품질</h3>
+                      <p class="mega-desc">노이즈를 줄이고 진짜 ‘머무름’에 가까운 피드백만 반영합니다.</p>
+                      <div class="mega-links">
+                        <a href="#">가이드라인</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="gnb-item has-mega">
+            <a href="index.html#explore" class="gnb-link" data-mega="mega-explore">탐색</a>
+            <div class="mega" id="mega-explore" role="region" aria-label="탐색 하위 메뉴">
+              <div class="mega-inner">
+                <div class="mega-grid">
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1559925393-8fa0a46d5097?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">지역별</h3>
+                      <p class="mega-desc">동네 단위로 분위기 좋은 매장을 모아두었습니다.</p>
+                      <div class="mega-links">
+                        <a href="#">서울</a>
+                        <a href="#">경기</a>
+                        <a href="#">지방 주요 도시</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">무드</h3>
+                      <p class="mega-desc">작업·데이트·혼자 쉼 등 상황에 맞는 공간을 고릅니다.</p>
+                      <div class="mega-links">
+                        <a href="#">집중</a>
+                        <a href="#">대화</a>
+                        <a href="#">힐링</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">메뉴 큐레이션</h3>
+                      <p class="mega-desc">시즌 원두와 시그니처 음료를 테마별로 소개합니다.</p>
+                      <div class="mega-links">
+                        <a href="#">시즌</a>
+                        <a href="#">디카페인</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="gnb-item has-mega">
+            <a href="index.html#mag" class="gnb-link" data-mega="mega-mag">매거진</a>
+            <div class="mega" id="mega-mag" role="region" aria-label="매거진 하위 메뉴">
+              <div class="mega-inner">
+                <div class="mega-grid">
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">에디토리얼</h3>
+                      <p class="mega-desc">바리스타 인터뷰와 공간 스토리를 길게 읽습니다.</p>
+                      <div class="mega-links">
+                        <a href="#">이번 주 픽</a>
+                        <a href="#">아카이브</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">브리프</h3>
+                      <p class="mega-desc">짧은 카드 뉴스로 트렌드를 전합니다.</p>
+                      <div class="mega-links">
+                        <a href="#">커피 트렌드</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">영상</h3>
+                      <p class="mega-desc">로스팅·내추럴 와인 페어링 등 영감을 담았습니다.</p>
+                      <div class="mega-links">
+                        <a href="#">클립</a>
+                        <a href="#">다큐</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="gnb-item has-mega">
+            <a href="index.html#support" class="gnb-link" data-mega="mega-support">고객지원</a>
+            <div class="mega" id="mega-support" role="region" aria-label="고객지원 하위 메뉴">
+              <div class="mega-inner">
+                <div class="mega-grid">
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">문의</h3>
+                      <p class="mega-desc">제휴·입점·서비스 관련 문의를 받습니다.</p>
+                      <div class="mega-links">
+                        <a href="#">1:1 문의</a>
+                        <a href="#">FAQ</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">입점 안내</h3>
+                      <p class="mega-desc">매장 정보 등록과 노출 정책을 안내합니다.</p>
+                      <div class="mega-links">
+                        <a href="#">가이드 PDF</a>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="mega-card">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=200&h=200&fit=crop" alt="" width="72" height="72" class="mega-thumb" loading="lazy">
+                    <div class="mega-body">
+                      <h3 class="mega-title">계정</h3>
+                      <p class="mega-desc">알림·개인정보 설정을 관리합니다.</p>
+                      <div class="mega-links">
+                        <a href="#">로그인</a>
+                        <a href="#">알림 설정</a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-util">
+        <a href="#" class="btn-pill">취향 추천 받기</a>
+        <button type="button" class="icon-btn" aria-label="언어 선택">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </button>
+        <button type="button" class="icon-btn" aria-label="검색">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="메뉴 열기">
+          <svg class="icon-hamburger" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html#intro">소개</a></li>
+        <li><a href="index.html#ai">AI 추천</a></li>
+        <li><a href="index.html#explore">탐색</a></li>
+        <li><a href="index.html#mag">매거진</a></li>
+        <li><a href="index.html#support">고객지원</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="sub-main" id="main">
+    <div class="sub-shell sub-shell--board">
+      <nav class="board-page-breadcrumb" aria-label="breadcrumb">
+        <a href="index.html">홈</a>
+        <span class="board-page-breadcrumb__sep" aria-hidden="true">&gt;</span>
+        <a href="notice.html">게시판</a>
+        <span class="board-page-breadcrumb__sep" aria-hidden="true">&gt;</span>
+        <a href="notice.html">공지사항</a>
+        <span class="board-page-breadcrumb__sep" aria-hidden="true">&gt;</span>
+        <span aria-current="page">상세</span>
+      </nav>
+
+      <a href="notice.html" class="sub-back">← 공지 목록으로</a>
+
+      <h1 class="visually-hidden">공지 상세</h1>
+
+      <article id="post-1" class="notice-detail-post">
+        <div class="notice-detail-meta">
+          <span>등록일 2026.04.17</span>
+          <span>조회 1,204</span>
+        </div>
+        <h2 class="notice-detail-title">AI 취향 프로필 베타 오픈 및 이용 안내</h2>
+        <div class="notice-detail-body">
+          <p>안녕하세요, cafelog입니다. AI 기반 취향 프로필 기능이 베타 단계로 오픈되었습니다. 아래 내용을 확인하신 뒤 서비스를 이용해 주세요.</p>
+          <ul>
+            <li>베타 기간 중 일부 추천 결과는 실험 알고리즘이 적용될 수 있습니다.</li>
+            <li>설문·체크인 정보는 맞춤 추천 품질 향상에만 활용됩니다.</li>
+            <li>문의는 고객센터 또는 앱 내 1:1 문의로 접수해 주세요.</li>
+          </ul>
+          <p>보다 나은 추천 경험을 위해 많은 피드백 부탁드립니다. 감사합니다.</p>
+        </div>
+      </article>
+
+      <article id="post-2" class="notice-detail-post">
+        <div class="notice-detail-meta">
+          <span>등록일 2026.04.10</span>
+          <span>조회 892</span>
+        </div>
+        <h2 class="notice-detail-title">시스템 점검 안내 (4/22 새벽)</h2>
+        <div class="notice-detail-body">
+          <p>서비스 안정화를 위해 아래 일시에 시스템 점검이 진행됩니다.</p>
+          <ul>
+            <li><strong>일시:</strong> 2026년 4월 22일(화) 02:00 ~ 05:00 (약 3시간, KST)</li>
+            <li><strong>영향:</strong> 해당 시간 동안 앱·웹 일부 기능이 제한될 수 있습니다.</li>
+          </ul>
+          <p>점검 종료 후 별도 공지 없이 정상화됩니다. 이용에 불편을 드려 죄송합니다.</p>
+        </div>
+      </article>
+
+      <article id="post-3" class="notice-detail-post">
+        <div class="notice-detail-meta">
+          <span>등록일 2026.03.28</span>
+          <span>조회 756</span>
+        </div>
+        <h2 class="notice-detail-title">매장 제휴 신청 프로세스 개편</h2>
+        <div class="notice-detail-body">
+          <p>파트너 카페 제휴 신청 절차를 단순화하고, 심사·등록 단계별 안내를 강화하였습니다.</p>
+          <ul>
+            <li>신청서 양식 및 필수 서류 목록이 업데이트되었습니다.</li>
+            <li>심사 소요 기간은 영업일 기준 5~10일입니다.</li>
+            <li>자세한 가이드는 입점 안내 페이지에서 PDF로 내려받을 수 있습니다.</li>
+          </ul>
+          <p>앞으로도 동반 성장할 수 있는 파트너십을 만들어 가겠습니다.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <nav class="footer-links" aria-label="푸터 정책">
+        <a href="#">개인정보처리방침</a>
+        <a href="#">사업장 위치</a>
+        <a href="notice.html">공지사항</a>
+      </nav>
+      <div class="footer-family">
+        <label class="visually-hidden" for="familySite">패밀리 사이트</label>
+        <select id="familySite" class="family-select">
+          <option value="">FAMILY SITE</option>
+          <option value="#">그룹사 A</option>
+          <option value="#">그룹사 B</option>
+        </select>
+      </div>
+    </div>
+    <div class="footer-divider" role="presentation"></div>
+    <div class="footer-bottom">
+      <p class="footer-slogan">취향에 맞는 한 잔, <span class="footer-slogan-accent">Wellness in every sip</span></p>
+      <div class="footer-meta">
+        <div class="footer-badges" aria-hidden="true">
+          <span class="badge-pill">WA</span>
+          <span class="badge-pill">ISMS</span>
+        </div>
+        <div class="footer-social" aria-label="소셜 링크">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zm5.25-4a1.25 1.25 0 1 1-1.25 1.25A1.25 1.25 0 0 1 17.25 5.5z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.7 31.7 0 0 0 0 12a31.7 31.7 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1 31.7 31.7 0 0 0 .5-5.8 31.7 31.7 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg></a>
+        </div>
+        <p class="footer-fine">
+          서울특별시 종로구 테헤란로 00길 00 &nbsp;|&nbsp; 대표이사 홍길동 &nbsp;|&nbsp; 사업자등록번호 000-00-00000<br>
+          고객센터 1588-0000 (평일 09:00–18:00) &nbsp;|&nbsp; 이메일 hello@cafelog.app
+        </p>
+        <p class="footer-copy">© cafelog. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
